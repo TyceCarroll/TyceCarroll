@@ -1,14 +1,14 @@
-## Hey there 😎
+### Hey there 😎
 
-# I'm Tyce, a Data Analyst from Kansas City.
+I'm Tyce, a Data Analyst from Kansas City.
 
-# I currently study fully time and make passion projects on the side.
+I currently study fully time and make passion projects on the side.
 
-# My interests are in AI/ML development + Earth & Health Sciences.
+My interests are in AI/ML development + Earth & Health Sciences.
 
-# I primarily use Python, Java and Web-Dev Languages.
+I primarily use **Python, Java and Web-Dev Languages**.
 
-# Check out my pinned projects to see what I'm working on right now!
+Check out my pinned projects to see what I'm working on right now!
 
 <!--
 **TyceCarroll/TyceCarroll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
