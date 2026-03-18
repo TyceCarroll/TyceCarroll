@@ -1,4 +1,4 @@
-### Hey there 😎
+### Hey there!
 
 I'm Tyce, a Data Analyst from Kansas City.
 
